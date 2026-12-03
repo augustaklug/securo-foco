@@ -87,7 +87,7 @@ def manifest() -> dict:
         light, dark = build(hue, neutral, accent_light, accent_dark)
         themes.append({"key": key, "name": {"en": en, "pt-BR": pt}, "light": light, "dark": dark, "radius": RADIUS})
     return {
-        "id": "augustaklug/foco",
+        "id": "augustaklug/securo-foco",
         "name": "Foco",
         "description": {
             "en": "Calm themes with one accent, soft contrast and quiet charts, in light and dark.",
